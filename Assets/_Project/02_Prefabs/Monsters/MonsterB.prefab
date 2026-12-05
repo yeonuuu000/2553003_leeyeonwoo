@@ -386,7 +386,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 764680546e160784abebe20710349412, type: 3}
   - {fileID: 21300000, guid: 5d39a9910805b2d4cacf9dbc85c0606b, type: 3}
   - {fileID: 21300000, guid: e34c8513d07e9c84ea16c324ea095e6c, type: 3}
-  attack1EffectStartFrame: 2
+  attack1EffectStartFrame: 1
   attack1EffectOffset: {x: -1.7, y: 2.6, z: 0}
   attack1EffectScale: {x: 0.9, y: 0.9, z: 1}
   attack1DamageFrame: 2
